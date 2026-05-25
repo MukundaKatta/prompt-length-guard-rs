@@ -1,0 +1,12 @@
+[package]
+name = "prompt-length-guard"
+version = "0.1.0"
+edition = "2021"
+description = "Enforce minimum and maximum length constraints on LLM prompts"
+license = "MIT"
+repository = "https://github.com/MukundaKatta/prompt-length-guard-rs"
+keywords = ["llm", "prompt", "validation", "length", "guard"]
+categories = ["text-processing"]
+exclude = ["target/*", ".github/*", "*.log"]
+
+[dependencies]
