@@ -1,1 +1,4 @@
 /target
+
+# Library: do not commit the lockfile
+Cargo.lock
